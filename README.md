@@ -396,9 +396,20 @@ A curated collection of **papers, datasets, code, and tools** for detecting tamp
     <td>ECCV</td>
     <td>Multi-level discrepancy features (zero-sum filters) + unified DCT–quantization embedding; RGB–DCT early fusion on ConvNeXt-V2, up to 7× higher throughput</td>
     <td><a href="https://github.com/qcf-568/DocTamper">Doc-Tamper</a>, <a href="https://github.com/wangyuxin87/Tampered_sroie">T-SROIE</a>, <a href="https://github.com/DrLuo/RTM">RTM</a>, <a href="https://l3i-share.univ-lr.fr/2023Finditagain/index.html">Find it again!</a></td>
-    <td>-</td>
-    <td>-</td>
-    <td>-</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+  </tr>
+
+  <tr>
+    <td>Dhouib et al. <a href="#ref66">[66]</a> : TDOC</td>
+    <td>2026</td>
+    <td>arXiv</td>
+    <td>Similarity-guided synthetic data generation for document tampering detection and localization using contrastive learning</td>
+    <td><a href="https://huggingface.co/datasets/MohamedDhouib1/TDoc-2.8M">TDoc-2.8M</a></td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
   </tr>
   </tbody>
 </table>
@@ -487,6 +498,10 @@ A curated collection of **papers, datasets, code, and tools** for detecting tamp
 ### AIForge-Doc (2026) <a href="#ref55">[55]</a>
 - Introduction: 4,061 receipts and forms (from CORD, WildReceipt, SROIE, XFUND; nine languages) whose numeric fields were forged with commercial AI inpainting APIs (Gemini 2.5 Flash Image, Ideogram v2 Edit); pixel-level masks in DocTamper format. Detectors trained on conventional forgeries and GPT-4o drop to near-chance performance on it.
 - Link: Not Available
+
+### TDoc-2.8M (2026) <a href="#ref66">[66]</a>
+- Introduction: A large-scale multilingual dataset of approximately 2.8 million document images with pixel-level annotations for pretraining document forgery detection and tampered text localization models. Primarily covers English, French, and Chinese.
+- Link: [Dataset Homepage](https://huggingface.co/datasets/MohamedDhouib1/TDoc-2.8M) | [Code](https://github.com/Mohamed-Dhouib/TDOC)
 
 ---
 
@@ -663,6 +678,14 @@ A curated collection of **papers, datasets, code, and tools** for detecting tamp
     <td>Pixel-level</td>
     <td>Train / Test (3,249 / 812)</td>
     <td>Receipts, Forms</td>
+  </tr>
+
+  <tr>
+    <td>TDoc-2.8M <a href="#ref66">[66]</a></td>
+    <td>English, French, Chinese (primarily)</td>
+    <td>Pixel-level</td>
+    <td>Pretraining (~2.8M images)</td>
+    <td>Documents</td>
   </tr>
   </tbody>
 </table>
@@ -1056,6 +1079,8 @@ A curated collection of **papers, datasets, code, and tools** for detecting tamp
 <a id="ref64"></a>[64] K. Ronfleux-Corail, G. Bernard, M. Coustaty and N. Sidère, "DocQT: Improving Document Forgery Localization Robustness via Diverse JPEG Quantization Tables," *arXiv preprint arXiv:2605.19688*, 2026. [Paper](https://arxiv.org/pdf/2605.19688) | [Data](https://github.com/Kyliroco/Improving-Document-Forgery-Localization-Robustness-via-Diverse-JPEG-Quantization-Tables)
 
 <a id="ref65"></a>[65] GenText-Forensics Challenge (RealText-V2 dataset), *ACM International Conference on Multimedia (MM) Grand Challenge*, 2026. [Challenge](https://gentext-forensics-acm-mm-2026.github.io/) | [Dataset](https://huggingface.co/datasets/vankey/RealText-V2)
+
+<a id="ref66"></a>[66] M. Dhouib, D. Buscaldi, S. Vanier and A. Shabou, "Leveraging Contrastive Learning for a Similarity-Guided Tampered Document Data Generation Pipeline," *arXiv preprint arXiv:2602.17322*, 2026. [Paper](https://arxiv.org/abs/2602.17322) | [Code](https://github.com/Mohamed-Dhouib/TDOC) | [Dataset](https://huggingface.co/datasets/MohamedDhouib1/TDoc-2.8M)
 
 ---
 
